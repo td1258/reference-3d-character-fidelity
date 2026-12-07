@@ -11,7 +11,7 @@
 
 ## 安装
 
-需要能够访问本仓库的 GitHub 账号。在终端运行：
+本仓库已公开，可直接克隆安装。在终端运行：
 
 ```sh
 git clone https://github.com/td1258/reference-3d-character-fidelity.git ~/.codex/skills/reference-3d-character-fidelity
@@ -37,4 +37,4 @@ git clone https://github.com/td1258/reference-3d-character-fidelity.git ~/.codex
 - [当前参考与规则](references/worker-default-20261207.md)
 - [修改记录](CHANGELOG.md)
 
-保留原照片，新版本图片使用新文件名；修改规则时同步更新修改记录。通过Git历史查看与回滚发布变更。参考素材随本私有仓库保存，不附加第三方素材再分发授权。
+保留原照片，新版本图片使用新文件名；修改规则时同步更新修改记录。通过Git历史查看与回滚发布变更。参考素材随本仓库保存，不附加第三方素材再分发授权。
