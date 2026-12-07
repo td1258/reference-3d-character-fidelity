@@ -79,3 +79,11 @@
 - 影响：td1258/reference-3d-character-fidelity由私有改为公开，任何人可查看和下载技能及参考图片；生成规则不变。
 - 验证：核对GitHub仓库可见性与远程提交。
 - 回滚：可将仓库改回私有并回退本次文档提交；已被他人下载的副本无法收回。
+
+## 1.8.0 · 2026-12-07 · 通用公开版
+
+- 文件：SKILL.md、README.md、LICENSE、ASSETS.md、references/*.json、CHANGELOG.md；工作区CHANGELOG.md。
+- 原因：用户明确技能要公开给大家使用，而非仅公开个人备份。
+- 影响：补充独立安装、调用示例、工具能力边界、图片与文字许可区分；清除来源清单的本机绝对路径。默认角色风格与构图不变，旧参考资源保留。
+- 验证：技能校验、相对链接、图片摘要、无本机绝对路径检查；不额外收费生成图片，不声称已在全部平台执行安装。
+- 回滚：Git回退本次提交；本地备份位于backups/reference-3d-character-fidelity-1.7.0-before-public-edition。
