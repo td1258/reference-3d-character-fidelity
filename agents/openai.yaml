@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考图三维人物高保真还原"
+  short_description: "依据指定样本转为暖色三维动画角色，优先锁定脸型、身材比例与原有表情"
+  default_prompt: "使用 $reference-3d-character-fidelity，将我提供的人物图片转成这组参考的三维动画风格，按照片保留脸型、真实胖瘦和表情，参考已确认的工人新版造型，默认生成一张左侧肖像、右侧正侧背三视图的设定图，并直接展示最终图片。"

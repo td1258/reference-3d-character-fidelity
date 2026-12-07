@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-04",
+  "images": [
+    {
+      "source": "/Users/xuexue/Downloads/红帽女孩三视图角色设定.png",
+      "file": "images/01-red-hat.png",
+      "description": "红帽女孩：柔软脸颊、小下巴、明显耳廓、长卷发与针织细节",
+      "sha256": "2852b9f35596040e3383a545543d0871cdfc8b4746aea470ed347dd3e08260ee"
+    },
+    {
+      "source": "/Users/xuexue/Downloads/canvas-image-image-1795516833067-cj0q5.png",
+      "file": "images/02-accountant.png",
+      "description": "盘发眼镜女性：圆润脸、短下巴、丰满髋部、日常装与绿礼服",
+      "sha256": "f31b2e57b72f2c760ab46b7dc11de64641ef87a7efcfab2212f32da072f61ed3"
+    },
+    {
+      "source": "/Users/xuexue/Downloads/canvas-image-image-1795516835523-libpj.png",
+      "file": "images/03-slender-man.png",
+      "description": "瘦长男性：窄长脸、长颈、窄肩、极细长四肢",
+      "sha256": "f170793ceea78d64a3d059f50fc0cb175c58fbda557b23157ebe86c2e2d0adca"
+    },
+    {
+      "source": "/Users/xuexue/Downloads/canvas-image-image-1795516837441-4i9ge.png",
+      "file": "images/04-stocky-man.png",
+      "description": "敦实男性：宽大下脸、圆腹、短粗四肢、秃顶卷发与胡须",
+      "sha256": "74747df96456478019a8d8782b6ca8fadf0694fc4d1c8b0e0ae7b38efd75ba29"
+    },
+    {
+      "source": "/Users/xuexue/Downloads/canvas-image-image-1795516842678-619rc.png",
+      "file": "images/05-curly-hair.png",
+      "description": "长卷发女性：上望眼神、雀斑、窄躯干、蓬松长发轮廓",
+      "sha256": "55be023cd1a2b77e5bfde97b43abd4d2f0445bada3ac23abcce209264fa0b5cc"
+    },
+    {
+      "source": "/Users/xuexue/Downloads/canvas-image-image-1795516847864-846u6.png",
+      "file": "images/06-square-jaw-man.png",
+      "description": "方下颌男性：宽方下脸、粗眉、露齿大笑、修长身体与动作表演",
+      "sha256": "83b28a54793e39411a22d663e8328b682ad7e0f24df5e1783abe6005d6d00286"
+    },
+    {
+      "source": "/Users/xuexue/Downloads/canvas-image-image-1795516849866-0mpuh.png",
+      "file": "images/07-short-hair.png",
+      "description": "短发女性：饱满头发体积、收窄下巴、挑眉侧望、窄腰长腿",
+      "sha256": "098c40055f99d21968c3b84408216728b2be69441ba8e26ad188b5743d29cd5c"
+    }
+  ],
+  "duplicate_source": "/Users/xuexue/Downloads/canvas-image-image-1795516835523-libpj (1).png",
+  "duplicate_matches_03": true
+}
